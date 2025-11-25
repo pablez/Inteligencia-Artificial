@@ -600,9 +600,24 @@
     </section>
 
     <section>
-        <h2>Datos completos</h2>
-        <p>Descargar dataset completo: <a href="responses_full.csv">responses_full.csv</a></p>
+      <h2>Tabla de variables</h2>
+      <div class="media">
+        <div class="table-wrap" style="width:100%">
+          <!-- Embed generated codebook if available -->
+          <iframe src="codebook.html" style="border:0;width:100%;min-height:320px;" title="Codebook"></iframe>
+        </div>
+      </div>
+      <div style="margin-top:10px;color:#555">
+        <h3 style="margin:6px 0">Notas sobre operacionalización</h3>
+        <p>La tabla completa se genera desde <code>seeds.generate_one()</code> y aparece arriba (si no se muestra, ejecuta <code>py generate_codebook.py --samples 1000</code> y recarga esta página).</p>
+        <p>Para análisis estadístico se recomienda normalizar categorías y crear variables dummy (0/1) para ítems múltiples (<code>ventajas</code>, <code>riesgos</code>).</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Datos completos</h2>
+      <p>Descargar dataset completo: <a href="responses_full.csv">responses_full.csv</a></p>
     </section>
     </div>
-</body>
-</html>
+  </body>
+  </html>
