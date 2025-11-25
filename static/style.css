@@ -1,0 +1,7 @@
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;line-height:1.4;padding:20px;background:#f7f7f7}
+main{max-width:780px;margin:0 auto;background:#fff;padding:20px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+h1{font-size:1.3rem;margin-bottom:10px}
+label, fieldset{display:block;margin:10px 0}
+input[type="text"], input[type="number"], select{width:100%;padding:8px;border:1px solid #ccc;border-radius:4px}
+button{background:#2b7cff;color:#fff;border:none;padding:10px 16px;border-radius:4px;cursor:pointer}
+button:hover{opacity:0.95}

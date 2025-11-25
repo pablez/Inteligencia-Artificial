@@ -1,0 +1,608 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Informe Encuesta IA - UPDS Cochabamba</title>
+    <style>
+        :root{--bg:#f7f7f7;--card:#ffffff;--accent:#2b7cff}
+        body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);margin:0;padding:18px}
+        header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+        h1{margin:0;font-size:1.3rem}
+        .toolbar{margin-left:auto}
+        .btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer}
+        .container{max-width:1100px;margin:16px auto}
+        section{background:var(--card);padding:14px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,0.06);margin-bottom:14px}
+        section h2{margin:0 0 8px 0;font-size:1.05rem}
+        .flex{display:flex;flex-direction:column;gap:12px}
+        .media{display:flex;flex-direction:column;gap:8px}
+        img{max-width:100%;height:auto;border-radius:6px}
+        table.dataframe{width:100%;border-collapse:collapse}
+        table.dataframe th, table.dataframe td{padding:6px;border:1px solid #ddd;text-align:left}
+        @media(min-width:900px){.media{flex-direction:row}.media img{width:48%}.media div.table-wrap{width:52%;overflow:auto}}
+        @media print{.btn{display:none} section{page-break-inside:avoid}}
+    </style>
+    <script>
+        function saveAsPDF(){ window.print(); }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Informe - Encuesta uso de IA (resumen)</h1>
+            <div class="toolbar">
+                <button class="btn" onclick="saveAsPDF()">Guardar/Exportar como PDF</button>
+            </div>
+        </header>
+        <p style="color:#555;margin-top:8px">Fecha de generación: 2025-11-25 01:48:21.255820+00:00</p>
+
+    <section>
+        <h2>1. age_range</h2>
+        <div class="media">
+            <img src="chart_age_range.png" alt="age_range">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>age_range</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>20-24</th>
+      <td>235</td>
+    </tr>
+    <tr>
+      <th>25-29</th>
+      <td>66</td>
+    </tr>
+    <tr>
+      <th>30-34</th>
+      <td>29</td>
+    </tr>
+    <tr>
+      <th>18-19</th>
+      <td>28</td>
+    </tr>
+    <tr>
+      <th>35+</th>
+      <td>26</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_age_range.csv">counts_age_range.csv</a></p>
+    </section>
+
+    <section>
+        <h2>2. gender</h2>
+        <div class="media">
+            <img src="chart_gender.png" alt="gender">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>gender</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>F</th>
+      <td>214</td>
+    </tr>
+    <tr>
+      <th>M</th>
+      <td>170</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_gender.csv">counts_gender.csv</a></p>
+    </section>
+
+    <section>
+        <h2>3. career</h2>
+        <div class="media">
+            <img src="chart_career.png" alt="career">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>career</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Ingeniería de Sistemas</th>
+      <td>106</td>
+    </tr>
+    <tr>
+      <th>Otros</th>
+      <td>60</td>
+    </tr>
+    <tr>
+      <th>Administración de Empresas</th>
+      <td>57</td>
+    </tr>
+    <tr>
+      <th>Ingeniería Industrial</th>
+      <td>45</td>
+    </tr>
+    <tr>
+      <th>Ingeniería Comercial</th>
+      <td>45</td>
+    </tr>
+    <tr>
+      <th>Derecho</th>
+      <td>41</td>
+    </tr>
+    <tr>
+      <th>Contaduría Pública</th>
+      <td>30</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_career.csv">counts_career.csv</a></p>
+    </section>
+
+    <section>
+        <h2>4. type_ia</h2>
+        <div class="media">
+            <img src="chart_type_ia.png" alt="type_ia">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>type_ia</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Solo IA de Lenguaje/Texto</th>
+      <td>184</td>
+    </tr>
+    <tr>
+      <th>IA especializada en mi campo</th>
+      <td>82</td>
+    </tr>
+    <tr>
+      <th>No utilizo IA para tareas técnicas</th>
+      <td>74</td>
+    </tr>
+    <tr>
+      <th>No utilizo ninguna herramienta de IA</th>
+      <td>44</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_type_ia.csv">counts_type_ia.csv</a></p>
+    </section>
+
+    <section>
+        <h2>5. freq_3months</h2>
+        <div class="media">
+            <img src="chart_freq_3months.png" alt="freq_3months">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>freq_3months</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>1 a 2 veces por semana</th>
+      <td>138</td>
+    </tr>
+    <tr>
+      <th>3 o más veces por semana</th>
+      <td>122</td>
+    </tr>
+    <tr>
+      <th>2 a 3 veces al mes</th>
+      <td>68</td>
+    </tr>
+    <tr>
+      <th>1 vez al mes o menos</th>
+      <td>36</td>
+    </tr>
+    <tr>
+      <th>No las he utilizado</th>
+      <td>20</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_freq_3months.csv">counts_freq_3months.csv</a></p>
+    </section>
+
+    <section>
+        <h2>6. docente_competence</h2>
+        <div class="media">
+            <img src="chart_docente_competence.png" alt="docente_competence">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>docente_competence</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>El docente la tolera, pero no ofrece guía pedagógica</th>
+      <td>166</td>
+    </tr>
+    <tr>
+      <th>Sí, el docente la usa como herramienta de apoyo en clase</th>
+      <td>114</td>
+    </tr>
+    <tr>
+      <th>Sí, el docente me enseña a usar la IA para mejorar mi aprendizaje técnico</th>
+      <td>56</td>
+    </tr>
+    <tr>
+      <th>No, el docente no integra la IA o la prohíbe</th>
+      <td>48</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_docente_competence.csv">counts_docente_competence.csv</a></p>
+    </section>
+
+    <section>
+        <h2>7. apoyo_pref</h2>
+        <div class="media">
+            <img src="chart_apoyo_pref.png" alt="apoyo_pref">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>apoyo_pref</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Acompañamiento del docente</th>
+      <td>160</td>
+    </tr>
+    <tr>
+      <th>Una combinación equilibrada entre docente e inteligencia artificial</th>
+      <td>110</td>
+    </tr>
+    <tr>
+      <th>Uso de herramientas de inteligencia artificial</th>
+      <td>79</td>
+    </tr>
+    <tr>
+      <th>No requiere apoyo</th>
+      <td>19</td>
+    </tr>
+    <tr>
+      <th>Otros</th>
+      <td>16</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_apoyo_pref.csv">counts_apoyo_pref.csv</a></p>
+    </section>
+
+    <section>
+        <h2>8. conocimiento_responsable</h2>
+        <div class="media">
+            <img src="chart_conocimiento_responsable.png" alt="conocimiento_responsable">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>conocimiento_responsable</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Intermedio</th>
+      <td>165</td>
+    </tr>
+    <tr>
+      <th>Básico</th>
+      <td>109</td>
+    </tr>
+    <tr>
+      <th>Avanzado</th>
+      <td>78</td>
+    </tr>
+    <tr>
+      <th>Nulo</th>
+      <td>32</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_conocimiento_responsable.csv">counts_conocimiento_responsable.csv</a></p>
+    </section>
+
+    <section>
+        <h2>9. revisar_criticamente</h2>
+        <div class="media">
+            <img src="chart_revisar_criticamente.png" alt="revisar_criticamente">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>revisar_criticamente</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Casi siempre</th>
+      <td>137</td>
+    </tr>
+    <tr>
+      <th>Siempre y contrasto con otras fuentes</th>
+      <td>117</td>
+    </tr>
+    <tr>
+      <th>Solo a veces</th>
+      <td>108</td>
+    </tr>
+    <tr>
+      <th>Nunca</th>
+      <td>22</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_revisar_criticamente.csv">counts_revisar_criticamente.csv</a></p>
+    </section>
+
+    <section>
+        <h2>10. mejora_comprension</h2>
+        <div class="media">
+            <img src="chart_mejora_comprension.png" alt="mejora_comprension">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>mejora_comprension</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>La ha mejorado bastante</th>
+      <td>156</td>
+    </tr>
+    <tr>
+      <th>La ha mejorado ligeramente</th>
+      <td>115</td>
+    </tr>
+    <tr>
+      <th>La ha mejorado mucho</th>
+      <td>77</td>
+    </tr>
+    <tr>
+      <th>No ha mejorado</th>
+      <td>36</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="counts_mejora_comprension.csv">counts_mejora_comprension.csv</a></p>
+    </section>
+
+    <section>
+        <h2>11. hours_per_week</h2>
+        <div class="media">
+            <img src="hist_hours.png" alt="hours_per_week">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>hours_per_week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>count</th>
+      <td>384.000000</td>
+    </tr>
+    <tr>
+      <th>mean</th>
+      <td>5.364583</td>
+    </tr>
+    <tr>
+      <th>std</th>
+      <td>5.416578</td>
+    </tr>
+    <tr>
+      <th>min</th>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>25%</th>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <th>50%</th>
+      <td>3.000000</td>
+    </tr>
+    <tr>
+      <th>75%</th>
+      <td>7.000000</td>
+    </tr>
+    <tr>
+      <th>max</th>
+      <td>20.000000</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="hours_description.csv">hours_description.csv</a></p>
+    </section>
+
+    <section>
+        <h2>12. ventajas</h2>
+        <div class="media">
+            <img src="chart_ventajas.png" alt="ventajas">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>ventajas</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Me ayuda a adaptarme a entornos digitales de aprendizaje</th>
+      <td>117</td>
+    </tr>
+    <tr>
+      <th>Acceso rápido a explicaciones y ejemplos técnicos</th>
+      <td>117</td>
+    </tr>
+    <tr>
+      <th>Considero que mejora mi perfil profesional</th>
+      <td>113</td>
+    </tr>
+    <tr>
+      <th>Ahorro de tiempo al realizar tareas</th>
+      <td>109</td>
+    </tr>
+    <tr>
+      <th>Apoyo para practicar ejercicios o problemas</th>
+      <td>108</td>
+    </tr>
+    <tr>
+      <th>Organización de ideas y estructura de trabajos</th>
+      <td>100</td>
+    </tr>
+    <tr>
+      <th>Mejora de la calidad de mis trabajos escritos</th>
+      <td>99</td>
+    </tr>
+    <tr>
+      <th>Otro: mayor rapidez en búsqueda</th>
+      <td>26</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="ventajas_counts.csv">ventajas_counts.csv</a></p>
+    </section>
+
+    <section>
+        <h2>13. riesgos</h2>
+        <div class="media">
+            <img src="chart_riesgos.png" alt="riesgos">
+            <div class="table-wrap"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>riesgos</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Me preocupa que afecte mi pensamiento crítico</th>
+      <td>100</td>
+    </tr>
+    <tr>
+      <th>Siento que dependo demasiado de la IA para hacer mis tareas</th>
+      <td>87</td>
+    </tr>
+    <tr>
+      <th>a pesar de usar IA</th>
+      <td>83</td>
+    </tr>
+    <tr>
+      <th>me cuesta aplicar los conocimientos en situaciones reales</th>
+      <td>83</td>
+    </tr>
+    <tr>
+      <th>Siento que</th>
+      <td>83</td>
+    </tr>
+    <tr>
+      <th>Me cuesta distinguir información correcta de la incorrecta</th>
+      <td>80</td>
+    </tr>
+    <tr>
+      <th>No tengo suficiente orientación docente sobre cómo usarla</th>
+      <td>80</td>
+    </tr>
+    <tr>
+      <th>Me resulta difícil aplicar por mí mismo/a lo que la IA me explica</th>
+      <td>75</td>
+    </tr>
+    <tr>
+      <th>Tengo dificultades para adaptarme a nuevas tecnologías o plataformas de IA</th>
+      <td>72</td>
+    </tr>
+    <tr>
+      <th>Otro: falta de ética en respuestas</th>
+      <td>12</td>
+    </tr>
+  </tbody>
+</table></div>
+        </div>
+        <p style="margin-top:10px">CSV: <a href="riesgos_counts.csv">riesgos_counts.csv</a></p>
+    </section>
+
+    <section>
+        <h2>Datos completos</h2>
+        <p>Descargar dataset completo: <a href="responses_full.csv">responses_full.csv</a></p>
+    </section>
+    </div>
+</body>
+</html>

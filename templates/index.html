@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Encuesta - Uso de IA (UPDS Cochabamba)</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <main>
+      <h1>Encuesta sobre el uso de la Inteligencia Artificial</h1>
+      <form method="post" action="/submit">
+        <label>1) Rango de edad:<br>
+          <select name="age_range" required>
+            <option value="18-19">18 a 19 años</option>
+            <option value="20-24">20 a 24 años</option>
+            <option value="25-29">25 a 29 años</option>
+            <option value="30-34">30 a 34 años</option>
+            <option value="35+">35 años o más</option>
+          </select>
+        </label>
+
+        <label>2) Género:<br>
+          <select name="gender" required>
+            <option value="F">Femenino</option>
+            <option value="M">Masculino</option>
+            <option value="O">Otro/Prefiero no decir</option>
+          </select>
+        </label>
+
+        <label>3) Carrera:<br>
+          <select name="career" required>
+            <option>Ingeniería de Sistemas</option>
+            <option>Ingeniería Comercial</option>
+            <option>Ingeniería Industrial</option>
+            <option>Administración de Empresas</option>
+            <option>Contaduría Pública</option>
+            <option>Derecho</option>
+            <option>Otros</option>
+          </select>
+        </label>
+
+        <label>4) Semestre:<br>
+          <select name="semester" required>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8+</option>
+          </select>
+        </label>
+
+        <label>5) Tipo de IA que utiliza principalmente:<br>
+          <select name="type_ia" required>
+            <option>Solo IA de Lenguaje/Texto</option>
+            <option>IA especializada en mi campo</option>
+            <option>No utilizo IA para tareas técnicas</option>
+            <option>No utilizo ninguna herramienta de IA</option>
+          </select>
+        </label>
+
+        <label>6) En los últimos 3 meses, ¿con qué frecuencia ha utilizado herramientas de inteligencia artificial para sus estudios o tareas técnicas?:<br>
+          <select name="freq_3months" required>
+            <option>No las he utilizado</option>
+            <option>1 vez al mes o menos</option>
+            <option>2 a 3 veces al mes</option>
+            <option>1 a 2 veces por semana</option>
+            <option>3 o más veces por semana</option>
+          </select>
+        </label>
+
+        <label>7) Aproximadamente, ¿cuántas horas a la semana utiliza herramientas de inteligencia artificial para sus estudios o tareas técnicas?:<br>
+          <input type="number" name="hours_per_week" min="0" step="1">
+        </label>
+
+        <label>8) ¿Cree que el profesorado de su carrera tiene las competencias necesarias para guiarlo en el uso pedagógico y responsable de la IA en clase?<br>
+          <select name="docente_competence" required>
+            <option>No, el docente no integra la IA o la prohíbe</option>
+            <option>El docente la tolera, pero no ofrece guía pedagógica</option>
+            <option>Sí, el docente la usa como herramienta de apoyo en clase</option>
+            <option>Sí, el docente me enseña a usar la IA para mejorar mi aprendizaje técnico</option>
+          </select>
+        </label>
+
+        <label>9) En general, ¿qué tipo de apoyo prefiere para fortalecer su aprendizaje técnico en su carrera?<br>
+          <select name="apoyo_pref" required>
+            <option>Acompañamiento del docente</option>
+            <option>Uso de herramientas de inteligencia artificial</option>
+            <option>Una combinación equilibrada entre docente e inteligencia artificial</option>
+            <option>No requiere apoyo</option>
+            <option>Otros</option>
+          </select>
+        </label>
+
+        <label>10) Puntúe su nivel de conocimiento sobre el uso responsable de herramientas de inteligencia artificial en sus estudios técnicos:<br>
+          <select name="conocimiento_responsable" required>
+            <option>Nulo</option>
+            <option>Básico</option>
+            <option>Intermedio</option>
+            <option>Avanzado</option>
+          </select>
+        </label>
+
+        <label>11) Cuando utiliza IA para apoyar sus tareas o estudios, ¿con qué frecuencia analiza críticamente las respuestas antes de usarlas?:<br>
+          <select name="revisar_criticamente" required>
+            <option>Nunca</option>
+            <option>Solo a veces</option>
+            <option>Casi siempre</option>
+            <option>Siempre y contrasto con otras fuentes</option>
+          </select>
+        </label>
+
+        <label>12) ¿En qué medida considera que el uso de IA ha mejorado su comprensión de los contenidos técnicos de su carrera?:<br>
+          <select name="mejora_comprension" required>
+            <option>No ha mejorado</option>
+            <option>La ha mejorado ligeramente</option>
+            <option>La ha mejorado bastante</option>
+            <option>La ha mejorado mucho</option>
+          </select>
+        </label>
+
+        <fieldset>
+          <legend>13) ¿Cuáles considera que son las principales ventajas del uso de inteligencia artificial en su aprendizaje técnico? (marque todas las que apliquen)</legend>
+          <ol>
+            <li><label><input type="checkbox" name="ventajas" value="Ahorro de tiempo"> Ahorro de tiempo al realizar tareas</label></li>
+            <li><label><input type="checkbox" name="ventajas" value="Acceso rapido"> Acceso rápido a explicaciones y ejemplos técnicos</label></li>
+            <li><label><input type="checkbox" name="ventajas" value="Organizacion"> Organización de ideas y estructura de trabajos</label></li>
+            <li><label><input type="checkbox" name="ventajas" value="Practica"> Apoyo para practicar ejercicios o problemas</label></li>
+            <li><label><input type="checkbox" name="ventajas" value="Mejora calidad"> Mejora de la calidad de mis trabajos escritos</label></li>
+            <li><label><input type="checkbox" name="ventajas" value="Adaptacion digital"> Me ayuda a adaptarme a entornos digitales de aprendizaje</label></li>
+            <li><label><input type="checkbox" name="ventajas" value="Perfil profesional"> Considero que mejora mi perfil profesional</label></li>
+            <li><label><input type="checkbox" name="ventajas" value="Otros"> Otros</label>
+                <input type="text" name="ventajas_otros" placeholder="Especifique otros beneficios (opcional)"></li>
+          </ol>
+        </fieldset>
+
+        <fieldset>
+          <legend>14) En relación con el uso de inteligencia artificial en sus estudios técnicos, ¿qué dificultades o riesgos ha observado? (marque todas las que apliquen)</legend>
+          <ol>
+            <li><label><input type="checkbox" name="riesgos" value="Distinguir info"> Me cuesta distinguir información correcta de la incorrecta</label></li>
+            <li><label><input type="checkbox" name="riesgos" value="Dependencia"> Siento que dependo demasiado de la IA para hacer mis tareas</label></li>
+            <li><label><input type="checkbox" name="riesgos" value="Aplicar individual"> Me resulta difícil aplicar por mí mismo/a lo que la IA me explica</label></li>
+            <li><label><input type="checkbox" name="riesgos" value="Aplicar situaciones reales"> Siento que, a pesar de usar IA, me cuesta aplicar los conocimientos en situaciones reales</label></li>
+            <li><label><input type="checkbox" name="riesgos" value="Adaptacion tecnologias"> Tengo dificultades para adaptarme a nuevas tecnologías o plataformas de IA</label></li>
+            <li><label><input type="checkbox" name="riesgos" value="Orientacion docente"> No tengo suficiente orientación docente sobre cómo usarla</label></li>
+            <li><label><input type="checkbox" name="riesgos" value="Pensamiento"> Me preocupa que afecte mi pensamiento crítico</label></li>
+            <li><label><input type="checkbox" name="riesgos" value="Otros"> Otros</label>
+                <input type="text" name="riesgos_otros" placeholder="Especifique otros riesgos (opcional)"></li>
+          </ol>
+        </fieldset>
+
+        <button type="submit">Enviar encuesta</button>
+      </form>
+    </main>
+  </body>
+  <script src="/static/script.js"></script>
+</html>
